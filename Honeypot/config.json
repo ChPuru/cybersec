@@ -1,0 +1,7 @@
+{
+  "ports": {
+    "21": "220 FTP Server ready.",
+    "22": "SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.1",
+    "80": "HTTP/1.1 200 OK\nContent-Type: text/html\n\n<h1>Welcome</h1>"
+  }
+}

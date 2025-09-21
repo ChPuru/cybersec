@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-time SIEM Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Real-time SIEM Dashboard</h1>
+        </header>
+        <main>
+            <div class="column">
+                <h2>All Logs</h2>
+                <ul id="logs-list"></ul>
+            </div>
+            <div class="column">
+                <h2>Alerts</h2>
+                <ul id="alerts-list"></ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

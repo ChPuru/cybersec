@@ -1,0 +1,17 @@
+admin
+login
+dashboard
+uploads
+assets
+js
+css
+img
+images
+api
+v1
+v2
+test
+dev
+backup
+.git
+.env

@@ -1,0 +1,15 @@
+www
+mail
+ftp
+localhost
+webmail
+smtp
+pop
+ns1
+ns2
+admin
+panel
+test
+dev
+api
+vpn

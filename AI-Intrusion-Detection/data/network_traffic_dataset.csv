@@ -1,0 +1,16 @@
+duration,protocol_type,service,flag,src_bytes,dst_bytes,count,srv_count,serror_rate,srv_serror_rate,same_srv_rate,diff_srv_rate,dst_host_count,dst_host_srv_count,dst_host_same_srv_rate,dst_host_diff_srv_rate,dst_host_same_src_port_rate,label
+0,tcp,http,SF,215,45076,2,2,0.0,0.0,1.0,0.0,0,255,1.0,0.0,0.0,benign
+0,tcp,http,SF,162,4528,2,2,0.0,0.0,1.0,0.0,1,255,1.0,0.0,0.0,benign
+0,udp,domain_u,SF,42,42,2,2,0.0,0.0,1.0,0.0,255,254,1.0,0.01,0.0,benign
+0,tcp,smtp,SF,233,1442,1,1,0.0,0.0,1.0,0.0,60,255,1.0,0.0,0.02,benign
+0,tcp,ftp_data,SF,0,136,1,1,0.0,0.0,1.0,0.0,255,19,0.07,0.06,0.0,benign
+0,tcp,private,S0,0,0,123,6,1.0,1.0,0.05,0.07,255,6,0.02,0.07,0.0,malicious
+0,tcp,private,S0,0,0,246,10,1.0,1.0,0.04,0.06,255,10,0.04,0.06,0.0,malicious
+0,tcp,http,SF,226,6588,2,2,0.0,0.0,1.0,0.0,2,255,1.0,0.0,0.0,benign
+0,tcp,private,REJ,0,0,229,12,0.0,0.0,0.05,0.07,255,12,0.05,0.07,0.0,malicious
+0,tcp,http,SF,300,1300,3,3,0.0,0.0,1.0,0.0,255,255,1.0,0.0,0.0,benign
+5,tcp,smtp,SF,1500,300,1,1,0.0,0.0,1.0,0.0,100,140,0.7,0.1,0.01,benign
+0,tcp,private,S0,0,0,100,5,1.0,1.0,0.05,0.06,255,5,0.02,0.08,0.0,malicious
+0,udp,private,SF,105,146,1,1,0.0,0.0,1.0,0.0,255,254,1.0,0.01,0.0,malicious
+0,tcp,ftp,SF,300,2500,1,2,0.0,0.0,1.0,0.0,30,120,0.5,0.2,0.01,benign
+0,tcp,private,REJ,0,0,1,1,0.0,0.0,1.0,0.0,255,1,0.0,1.0,1.0,malicious
